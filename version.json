@@ -1,0 +1,4 @@
+{
+  "ios": { "minBuild": 1, "url": "https://testflight.apple.com/join/B3pQWfYz" },
+  "android": { "minBuild": 1, "url": "" }
+}
